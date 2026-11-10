@@ -13,23 +13,13 @@ sidebar_newsletter: true
 toc: true
 ---
 
-## En phase de soumissions éditoriales&nbsp;:
+## Signés en maison d'édition, en attente de parution&nbsp;:
 
-### *Le Lapin rose*
+### *Un mensonge sans conséquence* (titre provisoire)
 
-(roman junior - cosy fantasy scientifique)
+(Young Adult - comédie romantique contemporaine feel good)
 
-J'ai lancé une première vague de soumissions pour ce roman. Au menu&nbsp;: une héroïne qui adore la science, un demi-frère pénible, une école haute en couleurs, de la solidarité, de la tolérance, peut-être un lapin rose&hellip; mais aussi, des expériences de physique, de chimie et de biologie amusantes et faciles à reproduire chez soi 😊.
-
-
-### *Un mensonge sans conséquence*
-
-(comédie romantique contemporaine feel good)
-
-J'ai changé le titre (mon titre de travail était *Pour que refleurisse son sourire*), mais je ne sais pas si celui-ci n'est pas un peu pourri aussi (je suis nulle en titres&nbsp;! 😅)
-
-*comédie romantique contemporaine feel good -- a participé au concours Fyctia <a href="https://www.fyctia.com/stories/et-que-refleurisse-son-sourire" target="_blank">Prix de la révélation new romance 2024</a>
--- a été **finaliste du <a href="https://www.instagram.com/p/C8O5XMRqK0P/?img_index=5" target="_blank">concours Bookbuster Romance 2024</a>***
+Une première version de ce roman avait été **finaliste du <a href="https://www.instagram.com/p/C8O5XMRqK0P/?img_index=5" target="_blank">concours Bookbuster Romance 2024</a>***.
 
 Le pitch&nbsp;:
 > Lorsqu'on lui diagnostique une grave maladie, la grand-mère de Kiana s’effondre. Toutes deux veillent l’une sur l’autre depuis toujours. Sans elle, qu'adviendra-t-il de sa petite-fille&nbsp;?
@@ -38,7 +28,16 @@ Le pitch&nbsp;:
 
 Lors de mon envoi au concours Bookbuster, j'attendais encore les retours de bêta-lecture. C'était donc un quasi premier jet que j'avais soumis, sans y croire, en partant du principe que "sur un malentendu, on ne sait jamais&hellip;" Faire partie des cinq finalistes parmi les plusieurs centaines de romans participants était déjà inespéré&nbsp;! Je n'ai pas été surprise de ne pas aller plus loin.
 
-Après avoir reçu les retours de bêta-lecture, j'ai effectué de nombreuses corrections sur le roman. La mouture finalisée est actuellement en phase de soumissions éditoriales.
+Après avoir reçu les retours de bêta-lecture, j'ai effectué de nombreuses corrections sur le roman. La mouture finalisée a trouvé sa place dans un très joli label Young Adult, et devrait arriver en librairie courant 2027. J'ai hâte que vous puissiez rencontrer Éliette, Kiana et Guillaume&nbsp;!
+
+
+## En phase de soumissions éditoriales&nbsp;:
+
+### *Le Lapin rose*
+
+(roman junior - cosy fantasy scientifique)
+
+J'ai lancé une première vague de soumissions pour ce roman. Au menu&nbsp;: une héroïne qui adore la science, un demi-frère pénible, une école haute en couleurs, de la solidarité, de la tolérance, peut-être un lapin rose&hellip; mais aussi, des expériences de physique, de chimie et de biologie amusantes et faciles à reproduire chez soi 😊.
 
 
 ### *E comme&hellip;*
@@ -77,7 +76,9 @@ Courant 2023, j'avais écrit environ 15&nbsp;000&nbsp;mots sur le premier jet de
 
 Mi-octobre 2024, j'ai repris de zéro l'écriture de ce roman, en ai écrit environ la moitié&hellip; avant de m'arrêter suite à un retour professionnel sur la structure prévisionnelle de mon intrigue&nbsp;: j'avais besoin de prendre du recul avant de décider de donner ou non une suite à ce projet, et sous quelle forme.
 
-Depuis fin février 2026, j'attaque une toute nouvelle version de ce roman, qui, au passage, a changé de titre de travail. Toute la trame est claire dans ma tête (même si mes personnages ont tendance à essayer d'en dévier, les vilains), et j'espère cette fois-ci mener enfin ce projet à son terme, dans une version qui a beaucoup évolué par rapport à ce que j'avais prévu en 2023, même si les thématiques principales restent les mêmes.
+Fin février 2026, j'ai attaqué une toute nouvelle version de ce roman, qui, au passage, a changé de titre de travail. Cette fois-ci, j'ai enfin mené le premier jet à son terme, dans une version qui a beaucoup évolué par rapport à ce que j'avais prévu en 2023, même si les thématiques principales restent les mêmes&nbsp;!
+
+Il est actuellement en cours de bêta-lecture.
 
 Le pitch&nbsp;:
 > Dans un monde reconfiguré par le changement climatique, où les migrations de population se font par centaines de millions de personnes et où l'Europe ne recule devant aucune méthode, aussi inhumaine soit-elle, pour que ses frontières restent fermées aux réfugiés, Chloé suit une formation pour devenir sapeuse-pompière professionnelle.
@@ -89,7 +90,7 @@ Lorsqu'elle est victime d'une agression, sa vie bascule.<br>
 
 (comédie romantique contemporaine feel good)
 
-Ce roman est actuellement en bêta-lecture. J'attends les derniers retours pour attaquer les corrections.
+Ce roman est actuellement en cours de corrections suite aux retours de bêta-lecture.
 
 Le pitch&nbsp;:
 > Quand Gabrielle se déguise en homme pour accompagner son amie Lizenn quelques jours dans sa famille et la débarrasser d'un prétendant un peu encombrant, elle ne s'attend ni à devoir remplacer au pied levé une chanteuse dans une réécriture bretonne en forme de comédie musicale de *Raison et sentiments*, le roman de Jane Austen… ni à tomber sous le charme du frère de Lizenn. 

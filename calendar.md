@@ -12,7 +12,7 @@ page_js:
 
 ## Prochains salons et dédicaces
 
-- Rien de prévu dans les semaines à venir
+- Le **28 novembre 2026**, en tant qu'autrice d'un roman finaliste, je serai présente à Toulouse pour la cérémonie de remise du <a href="https://www.instagram.com/prixdesauteursinconnus/" target="_blank">Prix des Auteurs Inconnus</a>. J'aurai quelques exemplaires de [*Cercueil et préjugés*](/publications/cercueil-et-prejuges) avec moi, si vous voulez vous le procurer avant épuisement des stocks, suite à l'annonce de fermeture des éditions Alter Real.
 
 ## Dernières parutions
 
@@ -27,19 +27,20 @@ page_js:
 
 ## Mes activités d'écriture en cours
 
-### En soumissions
+### En attente de corrections éditoriales
 
-Ma deuxième comédie romantique contemporaine, [*Un mensonge sans conséquence*](/publications/projets-en-cours/#un-mensonge-sans-conséquence), est en cours de soumissions éditoriales.
-Ce roman a été **finaliste** du <a href="https://www.instagram.com/p/C8O5XMRqK0P/?img_index=5" target="_blank">concours Bookbuster Romance 2024</a>.
+Ma comédie romantique contemporaine Young Adult, [*Un mensonge sans conséquence*](/publications/projets-en-cours/#un-mensonge-sans-conséquence), a trouvé sa maison d'édition. Le travail de corrections éditoriales sur ce roman devrait bientôt démarrer, pour une publication courant 2027.
+
+### En soumissions
 
 J'ai lancé une première vague de soumissions pour *E comme&hellip;*, mon texte court destiné à un public young adult, ainsi que pour [*Le Lapin rose*](/publications/projets-en-cours/#le-lapin-rose), un roman junior de fantasy légère, qui met la science et la solidarité à l'honneur.
 
 Après une nouvelle phase de corrections au cours de l'été 2025, j'ai également repris les soumissions de mon premier roman ado, [*Chasseuse de rêves*](/publications/projets-en-cours/#chasseuse-de-r%C3%AAves-titre-provisoire).
 
-### En cours d'écriture
+### En cours de corrections
 
-Suite à un retour professionnel début 2025 sur la structure de l'intrigue de [*−195,79°C*](/publications/projets-en-cours/#19579c), j'avais mis en pause ce projet. Après plusieurs mois de réflexion, j'ai décidé de nouvelles orientations pour le texte, et depuis fin février 2026, j'ai attaqué l'écriture d'un nouveau premier jet, sous un nouveau titre. Ce sera de l'anticipation young adult, teintée de thriller psychologique.
+Suite aux retours de bêta-lecture, je suis actuellement en phase de corrections sur ma dernière comédie romantique feel good, [*Breizh, son et sentiments*](/publications/projets-en-cours/#breizh-son-et-sentiments), qui, comme son titre l'indique, se déroule en Bretagne. 
 
-### En attente
+### En bêta-lecture
 
-Ma dernière comédie romantique feel good, [*Breizh, son et sentiments*](/publications/projets-en-cours/#breizh-son-et-sentiments), qui, comme son titre l'indique, se déroule en Bretagne, est en cours de bêta-lecture. Je m'attaquerai aux corrections quand j'aurai reçu tous les retours.
+Mon roman Young Adult [*−195,79°C*](/publications/projets-en-cours/#19579c) est en cours de bêta-lecture. Je m'attaquerai aux corrections quand j'aurai reçu tous les retours.

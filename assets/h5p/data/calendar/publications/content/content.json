@@ -4,114 +4,6 @@
         "media": "https://catherinephanvan.fr/assets/images/events/books.jpg"
       },
       "date": [
-                {
-          "asset": {
-            "media": "https://catherinephanvan.fr/assets/images/events/affiche-salon-imaginalivres-2025.jpg"
-          },
-          "headline": "Salon Imagina'livres",
-          "startDate": "2025,04,05",
-          "endDate": "2025,04,05",
-          "text": "<p>Salle du confluent, Portet-sur-Garonne (31)</p><p>Entrée gratuite</p><p>Le salon a lieu les 05 et 06 avril, mais je ne serai présente que la journée du samedi 5.</p><p><a href=\"https://www.instagram.com/p/DBwmr_8uqHz/\" target=\"_blank\">Voir l'événement</a></p>"
-        },
-        {
-          "asset": {
-            "media": "https://catherinephanvan.fr/assets/images/publications/mesaventures-vitaminees-cover.jpg"
-          },
-          "headline": "Mésaventures vitaminées",
-          "startDate": "2025,04,05",
-          "endDate": "2025,04,05",
-          "text": "<p>Une nouvelle de fantasy publiée dans une belle anthologie reliée et jaspée, <em>Festins imaginaires</em>.</p><p><a href=\"/publications/mesaventures-vitaminees/\">Découvrir la nouvelle</a></p>"
-        },
-        {
-          "asset": {
-            "media": "https://catherinephanvan.fr/assets/images/events/affiche-ouest-hurlant-2025.jpg"
-          },
-          "headline": "L'Ouest Hurlant",
-          "startDate": "2025,04,20",
-          "endDate": "2025,04,20",
-          "text": "<p>La Paillette, Rennes (35)</p><p>Entrée gratuite</p><p>Le festival a lieu les 19 et 20 avril, mais je ne serai présente que la journée du <strong>dimanche 20</strong>. Vous me trouverez en dédicace sur le stand des <strong>éditions HPF</strong> de 11h30 à 13h.</p><p><a href=\"https://www.instagram.com/ouesthurlant/\" target=\"_blank\">Voir l'événement</a></p>"
-        },
-        {
-          "asset": {
-            "media": "https://catherinephanvan.fr/assets/images/publications/la-nuit-des-betteraves-grimacantes-cover.jpg"
-          },
-          "headline": "La Nuit des betteraves grimaçantes",
-          "startDate": "2025,06,01",
-          "endDate": "2025,06,01",
-          "text": "<p>Une nouvelle fantastique à l'ambiance cosy, parue dans <em>L'Indé Panda n°14</em>.</p><p><a href=\"/publications/la-nuit-des-betteraves-grimacantes/\">Découvrir la nouvelle</a></p>"
-        },
-        {
-          "asset": {
-            "media": "https://catherinephanvan.fr/assets/images/publications/cercueil-et-prejuges-cover.jpg"
-          },
-          "headline": "Cercueil et préjugés (ebook)",
-          "startDate": "2025,06,20",
-          "endDate": "2025,06,20",
-          "text": "<p>Une comédie romantique contemporaine feel good désopilante, au cœur de la métropole bordelaise.</p><p>Sortie de la version ebook.</p><p><a href=\"/publications/cercueil-et-prejuges/\">Découvrir le roman</a></p>"
-        },
-        {
-          "asset": {
-            "media": "https://catherinephanvan.fr/assets/images/publications/cercueil-et-prejuges-cover.jpg"
-          },
-          "headline": "Cercueil et préjugés (broché)",
-          "startDate": "2025,06,26",
-          "endDate": "2025,06,26",
-          "text": "<p>Une comédie romantique contemporaine feel good désopilante, au cœur de la métropole bordelaise.</p><p>Sortie de la version brochée.</p><p><a href=\"/publications/cercueil-et-prejuges/\">Découvrir le roman</a></p>"
-        },
-        {
-          "asset": {
-            "media": "https://catherinephanvan.fr/assets/images/events/dedicace-cultura-bordeaux-lac.jpg"
-          },
-          "headline": "Dédicace à Cultura Bordeaux Lac",
-          "startDate": "2025,06,28",
-          "endDate": "2025,06,28",
-          "text": "<p>De <strong>14h à 18h</strong>, dédicace du roman <a href=\"/publications/cercueil-et-prejuges/\"><em>Cercueil et préjugés</em></a>.</p><p>Cultura Bordeaux Lac, 90 avenue des 40 journaux, Centre commercial Cœur Ginko, 33000&nbsp;Bordeaux</p>"
-        },
-        {
-          "asset": {
-            "media": "https://catherinephanvan.fr/assets/images/events/dedicace-cultura-begles.jpg"
-          },
-          "headline": "Dédicace à Cultura Bègles",
-          "startDate": "2025,07,05",
-          "endDate": "2025,07,05",
-          "text": "<p><strong>Tout l'après-midi</strong>, dédicace du roman <a href=\"/publications/cercueil-et-prejuges/\"><em>Cercueil et préjugés</em></a>.</p><p>Cultura Bègles, Rue Denis Papin, ZC Bègles -Tartifumes, 33130&nbsp;Bègles</p>"
-        },
-        {
-          "asset": {
-            "media": "https://catherinephanvan.fr/assets/images/events/dedicace-leclerc-saint-medard.jpg"
-          },
-          "headline": "Dédicace à l'Espace Culturel Leclerc Saint-Médard",
-          "startDate": "2025,08,09",
-          "endDate": "2025,08,09",
-          "text": "<p><strong>Toute la journée</strong>, dédicace du roman <a href=\"/publications/cercueil-et-prejuges/\"><em>Cercueil et préjugés</em></a>.</p><p>E.Leclerc Saint-Médard-En-Jalles, Avenue Descartes, 33167&nbsp;Saint-Médard-En-Jalles</p>"
-        },
-        {
-          "asset": {
-            "media": "https://catherinephanvan.fr/assets/images/events/dedicace-leclerc-langon.jpg"
-          },
-          "headline": "Dédicace à l'Espace Culturel Leclerc Langon",
-          "startDate": "2025,10,04",
-          "endDate": "2025,10,04",
-          "text": "<p><strong>Toute la journée</strong>, dédicace du roman <a href=\"/publications/cercueil-et-prejuges/\"><em>Cercueil et préjugés</em></a>.</p><p>E.Leclerc Langon, Centre commercial Moléon, 33210&nbsp;Langon</p>"
-        },
-        {
-          "asset": {
-            "media": "https://catherinephanvan.fr/assets/images/publications/salome-la-reine-du-sifflet-cover.jpg"
-          },
-          "headline": "Salomé, la reine du sifflet",
-          "startDate": "2025,11",
-          "endDate": "2025,11",
-          "text": "<p>Publication de ma nouvelle <em>Salomé, la reine du sifflet</em>, lauréate du concours Émergences 2025.</p><p><a href=\"/publications/salome-la-reine-du-sifflet/\">Découvrir la nouvelle</a></p>"
-        },
-        {
-          "asset": {
-            "media": "https://catherinephanvan.fr/assets/images/events/dedicace-cultura-begles.jpg"
-          },
-          "headline": "Dédicace à Cultura Bègles",
-          "startDate": "2025,12,06",
-          "endDate": "2025,12,06",
-          "text": "<p><strong>Toute la journée</strong>, dédicace du roman <a href=\"/publications/cercueil-et-prejuges/\"><em>Cercueil et préjugés</em></a>.</p><p>Cultura Bègles, Rue Denis Papin, ZC Bègles -Tartifumes, 33130&nbsp;Bègles</p>"
-        },
         {
           "asset": {
             "media": "https://catherinephanvan.fr/assets/images/events/dedicace-bloom-book.jpg"
@@ -183,10 +75,19 @@
           "startDate": "2026,10,09",
           "endDate": "2026,10,09",
           "text": "<p>Parution</p><p>Une nouvelle mêlant SF et fantastique, publiée dans <em>Ces ponts entre nous</em>, aux éditions 1115.</p><p><a href=\"/publications/une-fleur-parmi-les-nuages/\">Découvrir la nouvelle</a></p>"
+        },
+        {
+          "asset": {
+            "media": "https://catherinephanvan.fr/assets/images/publications/cercueil-et-prejuges-cover.jpg"
+          },
+          "headline": "Prix des Auteurs Inconnus",
+          "startDate": "2026,11,28",
+          "endDate": "2026,11,28",
+          "text": "<p>Cérémonie et rencontre</p><p>En tant qu'autrice d'un roman finaliste, je serai présente à Toulouse pour la cérémonie de remise du Prix des Auteurs Inconnus.</p><p><a href=\"/publications/cercueil-et-prejuges/\">Découvrir <em>Cercueil et préjugés</em>, finaliste du Prix</a></p>"
         }
       ],
-      "headline": "Mes publications et dédicaces - 2025/2026",
-      "text": "Retrouvez ici les dates de sortie de mes publications et celles de mes séances de dédicaces sur l'année passée et celle en cours.",
+      "headline": "Mes publications et dédicaces - 2026",
+      "text": "Retrouvez ici les dates de sortie de mes publications et celles de mes séances de dédicaces sur l'année en cours.",
       "defaultZoomLevel": "0",
       "language": "fr",
       "era": [

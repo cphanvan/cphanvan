@@ -7,10 +7,13 @@ toc: true
 toc_label: Liens utiles
 ---
 
+## Une fleur parmi les nuages
+
+[*Ces ponts entre nous*, anthologie anniversaire, Éditions 1115](/publications/une-fleur-parmi-les-nuages){: .btn .btn--info .btn--large .btn--linktree}
+
 ## Anaica
 
 [*Anaica*, une nouvelle d'uchronie steampunk](/publications/anaica){: .btn .btn--info .btn--large .btn--linktree}
-
 
 ## Cercueil et préjugés
 
@@ -25,17 +28,17 @@ toc_label: Liens utiles
 
 ### Toutes mes publications
 
-[Découvrir toutes mes publications (dont 9 nouvelles gratuites)](/publications){: .btn .btn--info .btn--large .btn--linktree}
+[Découvrir toutes mes publications (dont 10 nouvelles gratuites)](/publications){: .btn .btn--info .btn--large .btn--linktree}
 
 ### Mes romans en cours de travail
 
+[*Un mensonge sans conséquence* (comédie romantique YA)](/publications/projets-en-cours/#un-mensonge-sans-conséquence){: .btn .btn--info .btn--large .btn--linktree}
+
 [*Le Lapin rose* (cosy fantasy junior)](/publications/projets-en-cours/#le-lapin-rose){: .btn .btn--info .btn--large .btn--linktree}
 
-[*Breizh, son et sentiments* (comédie romantique)](/publications/projets-en-cours/#breizh-son-et-sentiments){: .btn .btn--info .btn--large .btn--linktree}
-
-[*Un mensonge sans conséquence* (comédie romantique)](/publications/projets-en-cours/#un-mensonge-sans-conséquence){: .btn .btn--info .btn--large .btn--linktree}
-
 [*E comme&hellip;* (texte court YA)](/publications/projets-en-cours/#e-comme){: .btn .btn--info .btn--large .btn--linktree}
+
+[*Breizh, son et sentiments* (comédie romantique YA)](/publications/projets-en-cours/#breizh-son-et-sentiments){: .btn .btn--info .btn--large .btn--linktree}
 
 [*Chasseuse de rêves* (roman ado)](/publications/projets-en-cours/#chasseuse-de-rêves){: .btn .btn--info .btn--large .btn--linktree}
 

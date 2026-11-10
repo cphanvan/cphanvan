@@ -49,14 +49,15 @@ Il a été <a href="https://www.fyctia.com/blog/articles/833" target="_blank">**
 
 ## Où vous le procurer
 
-* **En boutique**, dans votre librairie habituelle ou n'importe quelle grande surface culturelle (Cultura, Fnac, Espace Culturel Leclerc&hellip;)
+Les éditions Alter Real ont annoncé leur fermeture prochaine, prévue le 31 décembre 2026. D'ici là, la commercialisation de leur catalogue, et donc de mon roman, va s'arrêter progressivement.
 
-⚠️ Sauf rares exceptions, il est probable que le roman ne soit pas en rayon (il n'est pas diffusé), mais n'hésitez pas à demander à votre libraire de vous le commander&nbsp;: cela vous évitera d'avoir à régler des frais de port (et, **bonus, cela lui donnera peut-être envie de le découvrir et de le faire découvrir**).
-{: .notice}
+* **En version papier**&nbsp;: depuis le 1er novembre 2026, les librairies, grandes enseignes incluses, ne peuvent plus commander d'exemplaires papier de *Cercueil et préjugés*. Si votre libraire l'a en stock (c'est peu probable, mais pas impossible), vous pouvez le lui acheter. Sinon&nbsp;:
+  * quelques exemplaires sont encore en vente <a href="https://editions-alter-real.com/products/catherine-phan-van-cercueil-et-prejuges" target="_blank">directement sur le site de la maison d'édition</a>
+  * un (petit) stock reste disponible aussi via <a href="https://catherinephanvan.sumupstore.com/product/cercueil-et-prejuges" target="_blank">ma boutique en ligne</a> (jusqu'à épuisement des exemplaires en ma possession).
 
-* **En ligne**, directement [sur ma boutique](https://catherinephanvan.sumupstore.com/product/cercueil-et-prejuges), <a href="https://editions-alter-real.com/product/cercueil-et-prejuges/" target="_blank">sur le site de la maison d'édition</a>, ou sur toutes les plateformes habituelles, notamment&nbsp;:
-  * <a href="https://www.placedeslibraires.fr/livre/9782385754464-cercueil-et-prejuges-catherine-phan-van/" target="_blank">Place des libraires</a>
-  * <a href="https://www.cultura.com/p-cercueil-et-prejuges-9782385754464.html" target="_blank">Cultura</a>
+* **En numérique**&nbsp;: attention, après le 31 décembre 2026, la version numérique ne sera plus du tout disponible. Jusqu'à cette date, le roman reste en vente sur toutes les plateformes habituelles&nbsp;:
+  * <a href="https://www.placedeslibraires.fr/ebook/9782385754457-cercueil-et-prejuges-catherine-phan-van/" target="_blank">Place des libraires</a>
+  * <a href="https://www.cultura.com/p-cercueil-et-prejuges-11946638.html" target="_blank">Cultura</a>
   * <a href="https://www.fnac.com/a21354652/Catherine-Phan-Van-Cercueil-et-Prejuges" target="_blank">Fnac</a>
   * <a href="https://www.kobo.com/fr/fr/ebook/cercueil-et-prejuges?sId=670c2ced-ff1e-4775-9638-15b4f2ad9d6d" target="_blank">Kobo</a>
   * <a href="https://shop.vivlio.com/product/9782385754457_9782385754457_2/cercueil-et-prejuges" target="_blank">Vivlio</a>
