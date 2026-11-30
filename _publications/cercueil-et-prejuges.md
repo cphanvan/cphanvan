@@ -31,8 +31,11 @@ sidebar:
 
 ## Prix des Auteurs Inconnus 2026
 
-*Cercueil et préjugés* figure dans la <a href="https://www.instagram.com/p/DXXOOGojYF6/" target="_blank">sélection 2026 pour le Prix des Auteurs Inconnus, en catégorie "romance"</a>.<br>
-<img alt="couvertures des cinq romans de la sélection" src="/assets/images/publications/PAI-2026-selection-romance.webp">
+<img class="align-center" alt="photographie du roman et de son prix" src="/assets/images/publications/PAI-2026-laureat-romance.webp">
+
+*Cercueil et préjugés* est  <a href="https://www.instagram.com/p/DgS20FEDeA4/?img_index=5" target="_blank">lauréat du Prix des Auteurs Inconnus 2026</a>, en catégorie "romance".
+
+Vous pouvez retrouver mon interview réalisée dans le cadre de la sélection <a href="https://www.prixdesauteursinconnus.com/2026/11/24/interview-catherine-phan-van-2026/" target="_blank">sur le site du Prix</a>.
 
 ## Le roman
 
@@ -51,11 +54,9 @@ Il a été <a href="https://www.fyctia.com/blog/articles/833" target="_blank">**
 
 Les éditions Alter Real ont annoncé leur fermeture prochaine, prévue le 31 décembre 2026. D'ici là, la commercialisation de leur catalogue, et donc de mon roman, va s'arrêter progressivement.
 
-* **En version papier**&nbsp;: depuis le 1er novembre 2026, les librairies, grandes enseignes incluses, ne peuvent plus commander d'exemplaires papier de *Cercueil et préjugés*. Si votre libraire l'a en stock (c'est peu probable, mais pas impossible), vous pouvez le lui acheter. Sinon&nbsp;:
-  * quelques exemplaires sont encore en vente <a href="https://editions-alter-real.com/products/catherine-phan-van-cercueil-et-prejuges" target="_blank">directement sur le site de la maison d'édition</a>
-  * un (petit) stock reste disponible aussi via <a href="https://catherinephanvan.sumupstore.com/product/cercueil-et-prejuges" target="_blank">ma boutique en ligne</a> (jusqu'à épuisement des exemplaires en ma possession).
+* **En version papier**&nbsp;: un stock (modeste) reste **disponible via <a href="https://catherinephanvan.sumupstore.com/product/cercueil-et-prejuges" target="_blank">ma boutique en ligne</a>** (jusqu'à épuisement des exemplaires en ma possession). Si votre libraire a mon roman en rayon (c'est peu probable, mais pas 100% impossible), vous pouvez bien sûr le lui acheter. Sachez cependant que les librairies, grandes enseignes incluses, ne peuvent plus commander d'exemplaires papier de *Cercueil et préjugés*, et que la boutique de la maison d'édition a également fermé ses portes.
 
-* **En numérique**&nbsp;: attention, après le 31 décembre 2026, la version numérique ne sera plus du tout disponible. Jusqu'à cette date, le roman reste en vente sur toutes les plateformes habituelles&nbsp;:
+* **En numérique**&nbsp;: attention, après le 31 décembre 2026, la version numérique ne sera plus du tout disponible. Jusqu'à cette date, le roman demeure en vente sur toutes les plateformes habituelles&nbsp;:
   * <a href="https://www.placedeslibraires.fr/ebook/9782385754457-cercueil-et-prejuges-catherine-phan-van/" target="_blank">Place des libraires</a>
   * <a href="https://www.cultura.com/p-cercueil-et-prejuges-11946638.html" target="_blank">Cultura</a>
   * <a href="https://www.fnac.com/a21354652/Catherine-Phan-Van-Cercueil-et-Prejuges" target="_blank">Fnac</a>
