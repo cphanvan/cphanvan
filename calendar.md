@@ -12,7 +12,7 @@ page_js:
 
 ## Prochains salons et dédicaces
 
-- Le **28 novembre 2026**, en tant qu'autrice d'un roman finaliste, je serai présente à Toulouse pour la cérémonie de remise du <a href="https://www.instagram.com/prixdesauteursinconnus/" target="_blank">Prix des Auteurs Inconnus</a>. J'aurai quelques exemplaires de [*Cercueil et préjugés*](/publications/cercueil-et-prejuges) avec moi, si vous voulez vous le procurer avant épuisement des stocks, suite à l'annonce de fermeture des éditions Alter Real.
+Pas de date prévue prochainement.
 
 ## Dernières parutions
 

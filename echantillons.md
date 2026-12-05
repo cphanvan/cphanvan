@@ -277,8 +277,8 @@ Mais attention&nbsp;: faudrait pas plaindre mon père, non plus. Il est cocu, OK
 
 Alors, le Marcel, je le verrais bien se gratter l’arrière de la tête. Genre perplexe, tu sais&nbsp;:
 
-*– Ah ben&hellip; J’aurais pas cru&hellip; Mais y viennent pour quoi, les aut’, si c’est pas pour l’salaire, alors&nbsp;?
-– Non, non, attendez&hellip; Je pense qu’on s’est mal compris. Je vous demande ce qui vous **motive**&hellip;
+*– Ah ben&hellip; J’aurais pas cru&hellip; Mais y viennent pour quoi, les aut’, si c’est pas pour l’salaire, alors&nbsp;?\
+– Non, non, attendez&hellip; Je pense qu’on s’est mal compris. Je vous demande ce qui vous **motive**&hellip;\
 – Ah ben si, j’vous assure, j’ai bien compris, hein&nbsp;! Mais bon, moi, vous savez, c’boulot-là ou un autre, ici ou ailleurs, du moment qu’ça paye&hellip; J’vais pas faire la fine bouche&nbsp;!*
 
 Bon, là, ça me fait sourire, mais en fait, ce serait tragique. Parce que ce pauvre Marcel, s’il tombait sur mon père, jamais il serait embauché. Il se ferait jeter comme un malpropre. Il lui dirait qu’il est pas assez motivé. Comme ça. Sans plus d’explication.

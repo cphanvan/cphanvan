@@ -17,11 +17,9 @@ toc_label: Liens utiles
 
 ## Cercueil et préjugés
 
-[Où vous procurer le roman (broché ou numérique)](/publications/cercueil-et-prejuges/#o%C3%B9-vous-le-procurer){: .btn .btn--info .btn--large .btn--linktree}
+[Où vous procurer le roman (papier ou numérique)](/publications/cercueil-et-prejuges/#o%C3%B9-vous-le-procurer){: .btn .btn--info .btn--large .btn--linktree}
 
 [*Cercueil et préjugés*, une comédie romantique feel good](/publications/cercueil-et-prejuges){: .btn .btn--info .btn--large .btn--linktree}
-
-[Mes prochaines dédicaces](/agenda#prochaines-dédicaces){: .btn .btn--info .btn--large .btn--linktree}
 
 
 ## Mes autres textes
@@ -30,19 +28,23 @@ toc_label: Liens utiles
 
 [Découvrir toutes mes publications (dont 10 nouvelles gratuites)](/publications){: .btn .btn--info .btn--large .btn--linktree}
 
-### Mes romans en cours de travail
+### Mes romans à paraître
 
 [*Un mensonge sans conséquence* (comédie romantique YA)](/publications/projets-en-cours/#un-mensonge-sans-conséquence){: .btn .btn--info .btn--large .btn--linktree}
+
+### Mes romans en recherche d'éditeur 
 
 [*Le Lapin rose* (cosy fantasy junior)](/publications/projets-en-cours/#le-lapin-rose){: .btn .btn--info .btn--large .btn--linktree}
 
 [*E comme&hellip;* (texte court YA)](/publications/projets-en-cours/#e-comme){: .btn .btn--info .btn--large .btn--linktree}
 
-[*Breizh, son et sentiments* (comédie romantique YA)](/publications/projets-en-cours/#breizh-son-et-sentiments){: .btn .btn--info .btn--large .btn--linktree}
-
 [*Chasseuse de rêves* (roman ado)](/publications/projets-en-cours/#chasseuse-de-rêves){: .btn .btn--info .btn--large .btn--linktree}
 
-[Mes futures histoires](/publications/projets-en-cours){: .btn .btn--info .btn--large .btn--linktree}
+### Mes romans en cours de travail
+
+[*Breizh, son et sentiments* (comédie romantique YA)](/publications/projets-en-cours/#breizh-son-et-sentiments){: .btn .btn--info .btn--large .btn--linktree}
+
+[*&ndash;&nbsp;195,79 degrés Celsius* (thriller psychologique YA)](/publications/projets-en-cours/#19579c){: .btn .btn--info .btn--large .btn--linktree}
 
 ### Quelques anciens textes courts
 
@@ -79,6 +81,10 @@ toc_label: Liens utiles
 <a href="https://lindepanda.fr/interview-catherine-phan-van/" target="_blank">Interview n°1 sur le site de L'Indé Panda</a>{: .btn .btn--info .btn--large .btn--linktree}
 
 <a href="https://lindepanda.fr/interview-catherine-phan-van-2/" target="_blank">Interview n°2 sur le site de L'Indé Panda</a>{: .btn .btn--info .btn--large .btn--linktree}
+
+<a href="https://lindepanda.fr/interview-catherine-phan-van-3/" target="_blank">Interview n°3 sur le site de L'Indé Panda</a>{: .btn .btn--info .btn--large .btn--linktree}
+
+<a href="https://www.prixdesauteursinconnus.com/2026/11/24/interview-catherine-phan-van-2026/" target="_blank">Interview pour le Prix des Auteurs Inconnus 2026</a>{: .btn .btn--info .btn--large .btn--linktree}
 
 ### Sur internet
 
